@@ -1,0 +1,766 @@
+  header {
+      background: #adc6e0;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+      position: relative;
+    }
+
+
+
+    nav a, nav button {
+      color: #fff;
+      text-decoration: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      position: relative;
+    }
+
+
+    nav a:hover, nav button:hover {
+      background: #7caee1;
+    }
+
+
+
+    /* Tooltip customizado */
+    .tooltip-text {
+      position: absolute;
+      background: rgba(39, 32, 32, 0.85);
+      color: #ffffff;
+      padding: 15px 20px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      max-width: 500px;
+      line-height: 1.4;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 100;
+      top: 40px;
+      left: 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      word-wrap: break-word;
+    }
+
+
+
+    nav a:hover .tooltip-text {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+
+
+    .search-language-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+    }
+
+
+
+    #search-input {
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+      width: 180px;
+    }
+
+   
+#language-toggle {
+  display: none;
+}
+
+
+
+.search-language-container {
+  position: relative;
+  display: inline-block;
+}
+
+
+#language-btn {
+  background: #00509e;
+  color: white;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+}
+
+
+
+#language-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #96b0cb;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  min-width: 140px;
+  z-index: 100;
+  flex-direction: column;
+}
+
+
+
+#language-dropdown button {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  color: white;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+
+
+
+#language-dropdown button:hover {
+  background: #8eb6d1;
+}
+
+
+#language-toggle:checked + #language-btn + #language-dropdown {
+  display: flex;
+}
+
+/* ================= Tabela Bandeiras ================= */
+table tbody td img.flag {
+  width: 24px;
+  height: 16px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+
+
+     .foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+
+
+.banner {
+    width: 150%;          /* ocupa toda a largura da tela */
+    max-height: 450px;    /* altura máxima do banner */
+    object-fit: cover;    /* faz a imagem preencher o espaço sem distorcer */
+    border-radius: 30px;  
+}
+
+
+
+ bodyesportes {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+  }
+
+
+
+
+  #tabela {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+
+  #tabela h2 {
+    text-align: center;
+    color: #7697b9;
+    border-bottom: 4px solid #5b84ae;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+
+
+  th, td {
+    border: 1px solid #ffffff;
+    text-align: center;
+    padding: 10px 12px;
+  }
+
+
+  th {
+    background-color: #558cc3;
+    color: white;
+    font-weight: bold;
+  }
+
+
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+
+  tr:hover {
+    background-color: #f2f5fa;
+  }
+#atletas h2 {
+  color: #1d5995;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #1d5995;
+      text-align: center;
+  padding: 20px 20px;
+  margin-right: 20px;
+
+
+}
+
+
+
+.galeria-atletas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+
+.atleta {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+
+
+.atleta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+.atleta img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.atleta p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+
+/* Botão Ver Mais */
+.ver-mais {
+  margin-top: 30px;
+  text-align: center;
+}
+
+
+
+.ver-mais a {
+  text-decoration: none;
+  color: #1d5995;
+  font-weight: bold;
+  font-size: 1.1rem;
+  background: #fff;
+  padding: 10px 22px;
+  border-radius: 25px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+
+
+.ver-mais a:hover {
+  background: #1d5995;
+  color: white;
+  transform: translateX(5px);
+}
+
+
+
+@media (max-width: 600px) {
+  .galeria-atletas {
+    flex-direction: column;
+    align-items: center;
+  }
+  .atleta {
+    width: 80%;
+    max-width: 280px;
+  }
+}
+
+
+#descricao-olimpiadas {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #e3f2fd;
+  border-radius: 12px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: #0d47a1;
+}
+
+
+#descricao-olimpiadas h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+
+
+#descricao-olimpiadas p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+
+#marcas {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+
+#marcas h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #284bba;
+}
+
+
+
+.marcas-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.marca {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #121d8d;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.marca img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;  /* deixa a imagem redonda */
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.marca img:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.marca p {
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#marcas {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#marcas h2 {
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #364faf;
+}
+
+
+
+
+
+
+
+
+/* Quadrado azul que envolve todas as marcas */
+.quadrado-azul {
+  background-color: #aec4e2; /* azul */
+  border-radius: 15px;
+  padding: 30px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+
+
+
+
+
+
+/* Cada marca individual */
+.marca {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+
+.marca img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%; /* deixa redondo */
+  object-fit: cover;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+  background: white; /* branco atrás para destacar logos escuras */
+  padding: 5px;
+}
+
+
+
+
+.marca img:hover {
+  transform: scale(1.15);
+}
+
+
+
+
+
+
+
+
+footer {
+  background-color: #9cbed8; /* azul bebê */
+  color: #0e3053;
+  font-family: Arial, sans-serif;
+  padding: 30px 20px 15px 20px;
+  user-select: none;
+}
+
+
+
+
+
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+
+
+
+
+
+footer h3 {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+
+
+
+
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+footer ul li {
+  margin-bottom: 8px;
+}
+
+
+
+
+footer a {
+  color: #184875;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+
+
+footer a:hover {
+  color: #1b5b8d;
+  text-decoration: underline;
+}
+
+
+
+
+.app-oficial p {
+  font-size: 1rem;
+}
+
+
+
+
+.app-oficial a {
+  font-weight: 600;
+}
+
+
+
+
+
+
+.footer-bottom {
+  border-top: 1px solid #7598c5;
+  padding-top: 12px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+
+
+/* ================= TABELA TOP 10 PAÍSES ================= */
+#tabela {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#tabela h2 {
+    text-align: center;
+    color: #7697b9;
+    border-bottom: 4px solid #5b84ae;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd; /* Bordas mais suaves */
+    text-align: center;
+    padding: 10px 12px;
+}
+
+th {
+    background-color: #558cc3;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase; /* Deixa os textos em maiúsculo */
+}
+
+td {
+    background-color: #f9f9f9; /* Cor de fundo alternada para as células */
+    color: #333;
+    font-size: 1rem;
+}
+
+td img {
+    width: 30px;
+    height: 20px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+/* Efeito de hover nas linhas da tabela */
+tr:nth-child(even) {
+    background-color: #f2f5fa;
+}
+
+tr:hover {
+    background-color: #e0e8f7;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 600px) {
+    table, th, td {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+
+    td img {
+        width: 24px;
+        height: 16px;
+    }
+}
+
+
+
+
+
+
+
+    
